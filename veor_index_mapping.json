@@ -1,0 +1,36 @@
+{
+  "mappings": {
+    "properties": {
+      "name":                { "type": "text",
+                               "fields": { "keyword": { "type": "keyword" } } },
+      "entity_type":         { "type": "keyword" },
+      "text":                { "type": "text" },
+      "page":                { "type": "integer" },
+      "chapter_number":      { "type": "integer" },
+      "chapter_title":       { "type": "keyword" },
+
+      "creature_category":   { "type": "keyword" },
+      "size_type_alignment": { "type": "text" },
+      "armor_class":         { "type": "integer" },
+      "hit_points":          { "type": "integer" },
+      "speed":               { "type": "text" },
+      "challenge_rating":    { "type": "keyword" },
+      "abilities": {
+        "properties": {
+          "str": { "type": "integer" },
+          "dex": { "type": "integer" },
+          "con": { "type": "integer" },
+          "int": { "type": "integer" },
+          "wis": { "type": "integer" },
+          "cha": { "type": "integer" }
+        }
+      },
+
+      "item_type":  { "type": "keyword" },
+      "rarity":     { "type": "keyword" },
+      "attunement": { "type": "boolean" },
+
+      "area_code":  { "type": "keyword" }
+    }
+  }
+}
